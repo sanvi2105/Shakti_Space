@@ -18,7 +18,7 @@ import ResourcePage from "./components/Resources/ResourcePage";
 import JobPortal from "./components/jobportal/jobportal";
 import SuccessStories from "./components/Successstories/Successstories";
 import OrgDashboard from "./components/OrgDashboard/OrgDashboard";
-import AiAssistantPage from "./components/AiAssistantPage/AiassistantPage";
+import AiAssistantPage from "./components/AiassistantPage/AiassistantPage";
 import "./i18n";
 
 const App = () => {
