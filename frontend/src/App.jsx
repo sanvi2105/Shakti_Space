@@ -18,6 +18,7 @@ import ResourcePage from "./components/Resources/ResourcePage";
 import JobPortal from "./components/jobportal/jobportal";
 import SuccessStories from "./components/Successstories/Successstories";
 import OrgDashboard from "./components/OrgDashboard/OrgDashboard";
+import AiAssistantPage from "./components/AiAssistantPage/AiassistantPage";
 import "./i18n";
 
 const App = () => {
@@ -50,6 +51,7 @@ const App = () => {
         <Route path="/org-dashboard" element={<OrgDashboard />} />
         <Route path="/resource"  element={<LearningPage />} />
         <Route path="/resource/:moduleId" element={<ResourcePage />} />
+        <Route path="/ai-assistant" element={<AiAssistantPage />} />
         
       </Routes>
     </main>

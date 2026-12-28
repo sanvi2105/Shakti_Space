@@ -52,6 +52,7 @@ const Navbar = () => {
                 {
                     NavbarMenu.map((item) => {
                         return (
+                            
                             <li key={item.id}>
                                 <a
                                  href={item.link}

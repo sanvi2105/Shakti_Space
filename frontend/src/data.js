@@ -27,4 +27,9 @@ export const NavbarMenu=[
         title:"Dashboard",
         link:"/dashboard",
     },
+    {
+       id: 6, // use the next available id
+       title: "Portfolio AI",
+       link: "/ai-assistant",
+    },
 ];

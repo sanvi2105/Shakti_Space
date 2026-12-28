@@ -1,9 +1,12 @@
 import { setServers } from "node:dns/promises";
 setServers(["1.1.1.1", "8.8.8.8"]);
 
+import "dotenv/config";
+
 import express from "express"; //to import express
 import dotenv from "dotenv";
 import cors from "cors";
+import aiRoutes from "./routes/aiRoutes.js";
 
 import dbConnect from "./lib/db.js"; //import db connection
 import authRoutes from "./routes/authRoutes.js";
@@ -12,6 +15,7 @@ import progressRoutes from "./routes/progressRoutes.js";
 import storyRoutes from "./routes/storyRoutes.js";
 import applicationRoutes from "./routes/applicationRoutes.js";
 import path from "path";
+
 
 dotenv.config(); //read .env file
 
@@ -56,6 +60,7 @@ app.use("/api/users", userRoutes);
 app.use("/api/progress", progressRoutes);
 app.use("/api/stories", storyRoutes);
 app.use("/api/applications", applicationRoutes);
+app.use("/api/ai", aiRoutes);
 
 // Test Route (optional but useful)
 app.get("/api/test", (req, res) => {
