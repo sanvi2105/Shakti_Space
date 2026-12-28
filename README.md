@@ -2,114 +2,110 @@
 
 ## Overview
 
-This project is a full-stack web application built using the **MERN stack (MongoDB, Express.js, React, Node.js)** with the goal of empowering women by providing access to job opportunities, learning resources, and a supportive community.
+This project is a full-stack web application built using the **MERN stack (MongoDB, Express.js, React, Node.js)** with the goal of empowering women by providing access to job opportunities, learning resources, AI-assisted career tools, and a supportive community.
 
 The platform is designed to be **inclusive**, welcoming women from **all educational and professional backgrounds**—whether highly educated or just beginning their journey.
-
 
 ## Mission
 
 To create a space where women can:
 
-* Discover job opportunities
-* Learn and upskill
-* Share their journeys
-* Connect with organizations
+- Discover job opportunities (including voice-assisted AI recommendations)
+- Learn and upskill
+- Generate and review portfolio/progress reports
+- Share their journeys
+- Connect with organizations
 
 ## User Roles
 
 ### 👤 User (Job Seeker)
 
-* Can register and log in
-* Browse and apply for job opportunities
-* Track application status via dashboard
-* Access learning resources and modules
-* Read and share success stories
-
+- Can register and log in
+- Browse and apply for job opportunities
+- Use Work Hub AI voice recommendations to match roles to skills
+- Generate AI-assisted portfolio/progress reports and chat with the AI Assistant
+- Track application status via dashboard
+- Access learning resources and modules
+- Read and share success stories
 
 ### 🏢 Organisation
 
-* Can register and log in
-* Post job opportunities
-* View applicants
-* Manage hiring process
-* Track engagement through dashboard
-
+- Can register and log in
+- Post job opportunities
+- View applicants
+- Manage hiring process
+- Track engagement through dashboard
 
 ## Tech Stack
 
 ### 🔹 Frontend
 
-* React.js
-* Reactstrap / Bootstrap
-* Axios
-* React Router
+- React.js (Vite)
+- Reactstrap / Bootstrap
+- Axios
+- React Router
 
 ### 🔹 Backend
 
-* Node.js
-* Express.js
-* MongoDB (with Mongoose)
-* JWT Authentication
-* bcrypt for password hashing
+- Node.js
+- Express.js
+- MongoDB (with Mongoose)
+- JWT Authentication
+- bcrypt for password hashing
+- `@google/genai` (Gemini API integration)
 
 ## Authentication
 
-* Secure login & registration using JWT
-* Passwords hashed using bcrypt
-* Role-based access (User / Organisation)
-
+- Secure login & registration using JWT
+- Passwords hashed using bcrypt
+- Role-based access (User / Organisation)
 
 ## Key Features
 
-### 🧾 Job Portal
+### 🧾 Job Portal & Work Hub AI Recommendations
 
-* Organisations can post job openings
-* Users can apply regardless of educational background
+- Organisations can post job openings
+- Users can apply regardless of educational background
+- Voice/text AI job matching (`/api/ai/recommend-jobs`) grounded in database listings, with strict relevance rules to avoid unrelated filler roles
 
+### 🤖 AI Assistant & Portfolio Reports
+
+- Conversational AI Assistant (`/api/ai/chat`)
+- AI-generated portfolio/progress reports (`/api/ai/portfolio/generate`) backed by the `Portfolio` model
 
 ### 📊 Dashboards
 
-* **User Dashboard:**
-
-  * View applied jobs
-  * Track application progress
-
-* **Organisation Dashboard:**
-
-  * View job postings
-  * Track applicants and hiring
-
+- **User Dashboard:**
+  - View applied jobs
+  - Track application progress
+- **Organisation Dashboard:**
+  - View job postings
+  - Track applicants and hiring
 
 ### 📚 Learning Resources
 
-* Structured modules for skill development
-* Helps users improve knowledge and employability
-
+- Structured modules for skill development
+- Helps users improve knowledge and employability
 
 ### 🌟 Success Stories
 
-* Platform for sharing real-life journeys
-* Inspires and motivates other users
-
+- Platform for sharing real-life journeys
+- Inspires and motivates other users
 
 ### 🧭 Inclusive Design
 
-* Built for women from **all walks of life**
-* No strict barriers based on education or experience
-
+- Built for women from **all walks of life**
+- No strict barriers based on education or experience
 
 ## How It Works
 
 1. User/Organisation registers
 2. Logs in securely
 3. Based on role:
-
-   * Users explore jobs and apply
-   * Organisations post jobs and review candidates
-4. Users enhance skills through resources
+   - Users explore jobs, use AI recommendations/assistant, and apply
+   - Organisations post jobs and review candidates
+4. Users enhance skills through resources and AI reports
 5. Community grows through shared success stories
-
 
 ## Installation & Setup
 
@@ -118,51 +114,6 @@ To create a space where women can:
 ```bash
 git clone <your-repo-url>
 cd project-folder
-```
-
----
-
-### 2️⃣ Backend setup
-
-```bash
-cd backend
-npm install
-```
-
-Create `.env` file:
-
-```env
-PORT=8001
-MONGO_URI=your_mongodb_uri
-JWT_SECRET=your_secret
-```
-
-Run backend:
-
-```bash
-npm start
-```
-
----
-
-### 3️⃣ Frontend setup
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-## 🌐 Deployment
-
-* Frontend: Vercel
-* Backend: Render
-* Database: MongoDB Atlas
-
-
-## Acknowledgement
-
-This project is built with the vision of empowering women by providing opportunities, resources, and a platform to grow, regardless of their background.
 
 
 ## Live Demo
